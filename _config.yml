@@ -132,8 +132,8 @@ comments:
   giscus:
     repo: byrocuy/byrocuy.github.io # <gh-username>/<repo>
     repo_id: R_kgDORGOCHA
-    category:
-    category_id:
+    category: General
+    category_id: DIC_kwDORGOCHM4DM0of
     mapping: # optional, default to 'pathname'
     strict: # optional, default to '0'
     input_position: # optional, default to 'bottom'
