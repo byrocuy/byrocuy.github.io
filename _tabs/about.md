@@ -4,77 +4,57 @@ icon: fas fa-info-circle
 order: 4
 ---
 
-Applied AI Engineer building production conversational AI and backend systems for healthcare workflows. I work across multi-agent orchestration, tool calling, real-time communication, API integrations, performance optimization, deployment, and observability.
-
-My current work helps patients search for healthcare products, schedule appointments, complete payments, ask hospital questions, and connect with live agents through WhatsApp and web channels. I also support the operational side of these systems, from UAT readiness and deployment to monitoring, incident response, and security.
+Production AI Engineer with 2.5+ years building and operating LLM and multi-agent backend systems. I own end-to-end backend architecture, latency and cost optimization, and production reliability for a multi-channel healthcare AI platform handling ~80k sessions and ~330k traces per month across WhatsApp and web channels.
 
 ---
 
 ## Work Experience
 
-**Associate AI Engineer** @ PT. Bitheath Teknologi Pintar
+**AI Engineer** @ PT. Bithealth Teknologi Pintar  
+*Tangerang, Indonesia | February 2025 – Present*
 
-*Tangerang, Banten, Indonesia | February 2025 – Present*
+- Own backend architecture, PR reviews, and cross-team delivery (2–3 engineer team) for a multi-channel healthcare AI platform (**Python, FastAPI, LangChain, LangGraph, GPT, Gemini, MongoDB, Redis**) serving MCU, lab, radiology, and homecare booking over WhatsApp (8x8) and web WebSockets.
+- Cut production **P50 time-to-first-token from 10–12s to 2–3s** by streaming structured WebSocket responses, parallelizing operations, moving initialization to startup, and removing redundant processing.
+- Reduced slow-latency traces from **~500 to <50/week (>90% drop)** by building a 5-second timeout and multi-model fallback mechanism to handle provider rate limits and latency spikes without full model migration.
+- Raised **prompt cache hit rate from 50.7% to 82.7%**, cutting input token usage by **~42.2% (~$3,655/year saved)** by removing dynamic value injection from prompt prefixes and restructuring context into an append-only tail.
+- Built bidirectional live-agent handoff across WhatsApp and WebSockets (text/media messaging, session/history transfer, reconnection, fallback handling, SHA-256 verification), enabling AI to resolve **75% of attended sessions**.
+- Shipped a centralized WhatsApp notification API (with delivered/read/rejected callbacks), hospital-unit number unification (piloted across 4 hospitals), and an EMR-integrated deposit top-up payment agent; supported doctor-booking across **41 Siloam hospital units (26,400+ appointments, IDR 26.4B+ estimated revenue in H1 2026)** and owned production ops on AWS EC2 with Docker Compose, Nginx, Arize Phoenix, and Elastic APM.
 
-- Lead backend delivery of a multichannel healthcare conversational AI platform using **Python, FastAPI, LangChain, LangGraph, GPT-5.4 Nano/Mini, Gemini Flash 3.5, MongoDB, and Redis**; build multi-agent and tool-calling workflows for MCU, laboratory, radiology, and homecare services across WhatsApp via 8x8 and website WebSockets
-- Reduced production **P50 time-to-first-token from 10–12 seconds to 2–3 seconds** by streaming structured JSON over WebSockets, parallelizing sequential operations, moving initialization to application startup, and removing redundant processing and validation
-- Built live-agent handoff and bidirectional communication from scratch, supporting text, document, image, and video messages, session mapping, conversation-history transfer, agent status, reconnection, fallback handling, message delivery, and SHA-256 signature verification
-- Enabled AI to resolve **75% of attended patient sessions** from January–June 2026 without live-agent escalation; the chatbot handled approximately **48,000–50,000 attended sessions per month in June–July 2026**, reducing manual handling and improving context available to live agents
-- Supported the doctor-booking backend across **41 Siloam hospital units**, contributing to **26,400+ appointments** from January–June 2026 through authentication, notifications, service integration, data transformation, retries, security, deployment, monitoring, incident resolution, and bug fixes
-- Own UAT readiness and operations for **2–3 active projects** on EC2 using Docker Compose and Nginx; configure environment variables, ports, database/Redis access, API connectivity, network whitelisting, permissions, self-hosted Arize Phoenix observability, and Elastic APM monitoring
+**Jr. Prompt Engineer** @ PT. Skyshi Digital Indonesia  
+*Yogyakarta, Indonesia | May 2024 – February 2025*
 
-**Jr. Prompt Engineer** @ Skyshi Digital Indonesia
+- Built a travel-assistant chatbot in Python (**LangChain, LangGraph, OpenAI**) delivering personalized itineraries, booking reservations, and hotel/activity recommendations.
+- Cut external API and search response times **3x (from 10–12s to 2–3s)** by refactoring agent workflows and tools with async tool calls, fewer LLM hops, and caching.
 
-*Sleman, Yogyakarta, Indonesia | May 2024 – February 2025*
-
-- Developed a reliable and cost-efficient **travel assistant multi-agent chatbot** using LangChain, LangGraph, and OpenAI models to tailor travel itineraries, handle bookings, and provide recommendations
-- **Optimized agent flows and tools to achieve a 3x speed improvement** when interfacing with external data, including API requests, document extraction, and user inquiries
-- **Tech:** LangChain, LangGraph, FastAPI, Redis, OpenAI (GPT-3.5-Turbo, GPT-4o-mini, GPT-4o)
-
-**AI/ML Developer Intern** @ KLINIKOO
-
+**AI/ML Developer Intern** @ KLINIKOO  
 *Yogyakarta, Indonesia | November 2022 – December 2022*
 
-- Developed a **YOLOv5 object detection model** for early dental-problem detection, including dental caries and stains
-- **Improved model speed by 300% and accuracy by 15%**, achieving 0.765 mAP@0.5
-- Ensured data quality through preprocessing using Label Studio
+- Built a **YOLOv5** object detection model for early dental-problem detection (caries and stains), improving speed 3x and accuracy 15% (0.765 mAP@0.5) with Label Studio preprocessing.
 
 ---
 
-## Education
+## Core Skills
 
-**Universitas Gadjah Mada (UGM)**
-
-*Bachelor of Information Engineering | August 2019 – November 2023*
-
----
-
-## Top Skills
-
-- **Production AI:** Multi-agent Systems, LangGraph, LangChain, Tool Calling, Prompt Engineering
-- **Backend & Realtime:** Python, FastAPI, WebSockets, REST API Integration
-- **Data & Infrastructure:** MongoDB, Redis, Docker Compose, Nginx, AWS EC2
+- **AI & LLM:** LangChain, LangGraph, Multi-Agent Systems, Tool Calling, Prompt Engineering, Prompt Caching, GPT, Gemini
+- **Backend & Infrastructure:** Python, FastAPI, WebSockets, REST APIs, Docker, Docker Compose, Nginx, AWS EC2, Linux, GitHub Actions (CI/CD), pytest
+- **Data:** SQL, PostgreSQL, MongoDB, Redis, Git
 - **Observability:** Arize Phoenix, Elastic APM
-- **Machine Learning:** PyTorch, TensorFlow, OpenCV, scikit-learn, XGBoost, LightGBM
+- **Machine Learning:** PyTorch, scikit-learn, XGBoost
 
 ---
 
-## Honors & Awards
+## Education & Awards
 
-- 🏆 **Most Scalable Algorithm** — SATRIA DATA 2022 (Big Data Competition)
-
----
-
-## Certifications
-
-- **Mastering AI Bootcamp** — Skill Academy by Ruangguru
-- **Neural Networks and Deep Learning** — Coursera
+- **Universitas Gadjah Mada (UGM)** — Bachelor of Information Engineering (*August 2019 – November 2023*)
+- **Most Scalable Algorithm** — SATRIA DATA 2022 (Big Data Competition)
+- **Mastering AI Bootcamp** — Ruangguru Engineering Academy+ (*October 2023*)
 
 ---
 
 ## Contact
 
-- 💼 **LinkedIn:** [linkedin.com/in/roby-attoillah](https://www.linkedin.com/in/roby-attoillah/)
-- 💻 **GitHub:** [github.com/byrocuy](https://github.com/byrocuy)
+- **LinkedIn:** [linkedin.com/in/roby-attoillah](https://www.linkedin.com/in/roby-attoillah/)
+- **GitHub:** [github.com/byrocuy](https://github.com/byrocuy)
+- **Email:** [byrocuy@gmail.com](mailto:byrocuy@gmail.com)
 
-Open to Applied AI Engineer and AI Platform opportunities.
+Open to mid-level **AI Engineer**, **Applied AI Engineer**, and **LLM Backend Engineer** roles (onsite/hybrid, remote, or relocation).
